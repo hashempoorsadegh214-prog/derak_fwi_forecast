@@ -1,5 +1,5 @@
 {
-  "generated_at_tehran": "2026-12-08T17:02:21.293570+03:30",
+  "generated_at_tehran": "2026-12-08T20:34:46.336597+03:30",
   "source": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/charts/wms",
   "model": "ecmwf",
   "boundary_file": "Derak_Mountain.geojson",
